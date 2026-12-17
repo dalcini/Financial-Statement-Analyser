@@ -1,3 +1,10 @@
+<img width="1892" height="868" alt="Screenshot_20261217_134258-1" src="https://github.com/user-attachments/assets/8a67ae1a-b484-408c-925e-383628baf6d1" />
+<img width="1920" height="558" alt="Screenshot_20261217_134417" src="https://github.com/user-attachments/assets/7271cbc1-f036-4b73-a5e4-03ca2a44a4df" />
+<img width="1911" height="835" alt="Screenshot_20261217_134457" src="https://github.com/user-attachments/assets/c48caa5d-c914-42ca-bc3e-fad0a7c6819d" />
+<img width="1909" height="616" alt="Screenshot_20261217_134523" src="https://github.com/user-attachments/assets/49e378fc-89c7-4978-ba8c-8b8a448e6d53" />
+<img width="1912" height="613" alt="Screenshot_20261217_134537" src="https://github.com/user-attachments/assets/31d98cb4-4031-4175-a899-fba363e30edf" />
+<img width="1554" height="312" alt="Screenshot_20261217_134551" src="https://github.com/user-attachments/assets/7ef44658-14b6-4db0-b480-abafd9b074ec" />
+
 # 📊 5-Year Financial Statement Analyzer (NSE Companies)
 
 An end-to-end ETL pipeline and financial ratio dashboard analyzing 5 years of financial statements for 5 major NSE-listed companies across sectors.
